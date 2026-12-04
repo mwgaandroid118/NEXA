@@ -1,10 +1,10 @@
 {
-  "version": "0.1.1",
-  "notes": "Actualizaciones por internet, controles de Spotify y el menu de Nexa.",
+  "version": "0.1.2",
+  "notes": "El instalador lleva el icono de Nexa.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSL25LNEZ0aDJJem9LT1BIczVMN3RSa0NPaGpjeit5UGNMTWNVVjlvbFBDOFE3ZElFcEJiMTRVK0E1QWxZbmQvbWNLVXZwVzcwS3hVZkpvUlA1STNQWWN6Y0lXeUxlandNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDEyMDkyCWZpbGU6TmV4YV8wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKcVBwU24zMVQxbmxFN0lYRjd1dURybTJWbWtTYWdzNmFOVlpsbzNHYitEMjNYbkRZcFZxdi9lNWt1UnlwZWw2YVNPSSttS3dnVFJnbjJ6eSs1U3NXQ1E9PQo=",
-      "url": "https://github.com/mwgaandroid118/NEXA/releases/download/v0.1.1/Nexa-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSL25LNEZ0aDJJenZTUHJBSnlVN1FxVncvQWRIMkl0ZU9QTzRGQ2xsZmYyakRhcmtjaUZNcG16S3l6eEh4aGdkcXlkZ2U3c3dFeitMRDNBMXpHR1o5TVZpRmlXc3QxaEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDEyNjI3CWZpbGU6TmV4YV8wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKLzRVRGVUT3lnRFpEdE96endMVlE4RlprdXhxRVVGdC9EelBxWnJYbUxheEJxc0JTeGU3anRsZTEzYTNocFFFRFVERUVZcy9DSHRSNHdyZE51dG9ZQXc9PQo=",
+      "url": "https://github.com/mwgaandroid118/NEXA/releases/download/v0.1.2/Nexa-setup.exe"
     }
   }
 }
