@@ -1,10 +1,10 @@
 {
-  "version": "0.1.5",
-  "notes": "Revision de Ollama mas clara, barras de musica animadas y avisos que se desvanecen.",
+  "version": "0.1.6",
+  "notes": "Nexa habla con su voz de ElevenLabs. Si esa voz se acaba o deja de estar disponible, pasa a la voz de Windows y se queda ahi.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSL25LNEZ0aDJJem1KTndkZVVRbGJYcHJNZHdLaktDQjZpMXdzYWtnVEFIdmUwK2tJdUM2cXZRVlVob29GRDRlWG83SzMvQlQ0VzhzazNReEU0WFNNM3JYRFZXNGNtUGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE5MzIyCWZpbGU6TmV4YV8wLjEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjUKTVZsNkFBQjcxNUpCbDNPR0twSWlDK0I3RUhBaTZ3WE5aa1pZZkp3S2ZIWUxwRzJacUtvQm54d2hmQkhKK0NrQXQrWHpNSW1kSDRTQUpnMmZGMXZLQXc9PQo=",
-      "url": "https://github.com/mwgaandroid118/NEXA/releases/download/v0.1.5/Nexa-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSL25LNEZ0aDJJenM2dWVEd0hUaGJvcG1PSWYzSDVxL1lCdEJWdFRWOVhjR29QV0t6REV4T3ZjZHBxTWtuR21tUklabExLb2hZUmdYY0l0dm9yNkpybFJqczdGa3VhaHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI0MjY4CWZpbGU6TmV4YV8wLjEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjYKb3R2bTgvK0lhZXhKaEI2T0JhL05TdVFQUHMySzBBM0lvRzF3VHVMYjRJK1dmYUc3T2NrT2pxT2hMUEtoc3Bhayt0L2xyR3k5TGtMSnorci9tUGI5RGc9PQo=",
+      "url": "https://github.com/mwgaandroid118/NEXA/releases/download/v0.1.6/Nexa-setup.exe"
     }
   }
 }
