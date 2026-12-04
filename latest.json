@@ -1,10 +1,10 @@
 {
-  "version": "0.1.2",
-  "notes": "El instalador lleva el icono de Nexa.",
+  "version": "0.1.3",
+  "notes": "Ollama se revisa desde la app, el descanso se mantiene y Nexa habla al decir algo.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSL25LNEZ0aDJJenZTUHJBSnlVN1FxVncvQWRIMkl0ZU9QTzRGQ2xsZmYyakRhcmtjaUZNcG16S3l6eEh4aGdkcXlkZ2U3c3dFeitMRDNBMXpHR1o5TVZpRmlXc3QxaEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDEyNjI3CWZpbGU6TmV4YV8wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKLzRVRGVUT3lnRFpEdE96endMVlE4RlprdXhxRVVGdC9EelBxWnJYbUxheEJxc0JTeGU3anRsZTEzYTNocFFFRFVERUVZcy9DSHRSNHdyZE51dG9ZQXc9PQo=",
-      "url": "https://github.com/mwgaandroid118/NEXA/releases/download/v0.1.2/Nexa-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSL25LNEZ0aDJJenNBNXBvZDNGRTEyaFBlelYvQitaTm1Cb0R4TmkwVGRobzMreTNaUy9qOGhra1RndGdCdTk0RjVoSE5RaVdLK2pWNWkrUS9QOWdScnluQ2xsZWR6NFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE2Mjk4CWZpbGU6TmV4YV8wLjEuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjMKM3ZsNHBqWG5neHNEaytCb251MUxVaWlnaks0bDVwcFpyOTlNZGxyK2pRdndHUFE1NmJVRWhhZWpkdUgzREI3KzlzbWpIejlId2hFRm9odGViOGtBREE9PQo=",
+      "url": "https://github.com/mwgaandroid118/NEXA/releases/download/v0.1.3/Nexa-setup.exe"
     }
   }
 }
