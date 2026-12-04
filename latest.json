@@ -1,10 +1,10 @@
 {
-  "version": "0.1.4",
-  "notes": "Ajustes ya no vuelve arriba y el instalador se abre bien.",
+  "version": "0.1.5",
+  "notes": "Revision de Ollama mas clara, barras de musica animadas y avisos que se desvanecen.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSL25LNEZ0aDJJemltc1FFS014bUJhR3VQQm1jUTE0TGl2ZlBzN1lOUUJhcVNjYVdObExueGdaRmpLTzZMWmlWMHk0SDBkTWVVRUxybkw5dkExQ0pPYXhlVkdyWkdvWFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE3MDk3CWZpbGU6TmV4YV8wLjEuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQKNElJbzlFYmhxd1FLeXVsK21VQkpCY004T2ZPaVFvcWp3a0d2dlFmb1Q1ZjZjMEdGVlVJajFsenlzVmljUW4vdTdYWS9XcWx6SFVlc0N4bXFwZFUwQUE9PQo=",
-      "url": "https://github.com/mwgaandroid118/NEXA/releases/download/v0.1.4/Nexa-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSL25LNEZ0aDJJem1KTndkZVVRbGJYcHJNZHdLaktDQjZpMXdzYWtnVEFIdmUwK2tJdUM2cXZRVlVob29GRDRlWG83SzMvQlQ0VzhzazNReEU0WFNNM3JYRFZXNGNtUGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE5MzIyCWZpbGU6TmV4YV8wLjEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjUKTVZsNkFBQjcxNUpCbDNPR0twSWlDK0I3RUhBaTZ3WE5aa1pZZkp3S2ZIWUxwRzJacUtvQm54d2hmQkhKK0NrQXQrWHpNSW1kSDRTQUpnMmZGMXZLQXc9PQo=",
+      "url": "https://github.com/mwgaandroid118/NEXA/releases/download/v0.1.5/Nexa-setup.exe"
     }
   }
 }
