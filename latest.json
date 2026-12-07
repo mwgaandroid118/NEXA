@@ -1,10 +1,10 @@
 {
-  "version": "0.1.7",
-  "notes": "La ventana de Nexa vuelve a abrirse con el icono, el acceso directo y Ajustes. Puede consultar internet para clima y datos. El aviso personal se dice con su voz. El inicio con Windows se activa o se quita en Ajustes, y la copia de desarrollo ya no se abre sola.",
+  "version": "0.1.8",
+  "notes": "Corrige la comprobacion de la firma. Despues de instalar esta version, Actualizar desde Ajustes vuelve a funcionar.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSL25LNEZ0aDJJenVpVU1DbkpDbFpLc3FvVHJSUUFVRVY2OTVzUS91TjNWY0NneVkvQ2NxYkVNaFFIUVd6TEc1UUs4Ym9zVUhKTVlLd29zNWNnM0oyczlTQ0NKc29KWlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI4ODE0CWZpbGU6TmV4YV8wLjEuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjcKUGswbTZPSkhzeTQrVnljd2ZjQ2ordDJGaDdKWGJlTmpkcGFXU2NXbDFjQUR2U2dva09FdEk4eWZETmFGbWJQakxmL3VBSlVUWDBpZ1crNlAzT3ZBQ1E9PQo=",
-      "url": "https://github.com/mwgaandroid118/NEXA/releases/download/v0.1.7/Nexa-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSL25LNEZ0aDJJenZCaTdzL0g4cG1jR3l4VmY1WFMwMTliR3lRKzRUYWxJWU8wTTlzam1pbHlVbXFpbXgyNVF6b2V1QzVyV1FvNDI4NnFsM2dzSW9LYnN1a1pFdWRUZHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU1NDE4CWZpbGU6TmV4YV8wLjEuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgKYXg4djhVVmpyVmFCL095MWJCWWptcGdnL1oxZGpScS9vL24rY0N1NWFsTWxzaU5Ddk9iWXdRcjFzNzN1a2xaeVNrT2UyZVYwOGNqSkRtcXJsbjBmQVE9PQo=",
+      "url": "https://github.com/mwgaandroid118/NEXA/releases/download/v0.1.8/Nexa-setup.exe"
     }
   }
 }
